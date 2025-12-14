@@ -1,0 +1,255 @@
+/* CSS styles for the registration and enrollment system */
+/* File: style1.css */
+
+/* Global Styles */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body Styles */
+body {
+    background-image: linear-gradient(to LEFT, rgb(165, 179, 177), rgb(0, 0, 0));
+    padding-left: 30px; /* Adjusted padding for content alignment */
+}
+
+/* Header Styles */
+header {
+    padding-bottom: 20px;
+}
+
+#main-header {
+    position: absolute;
+    top: 0;
+    right: 0em;
+    width: 100%;
+    padding: 20px 100px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+/* Logo Styles */
+.logo {
+    background: url('logo.jpeg') no-repeat;
+    width: 100px;
+    height: 130px;
+    background-size: contain;
+    user-select: none;
+    position: relative;
+    left: 10em;
+}
+
+/* Navigation Styles */
+.navigation a {
+    position: relative;
+    font-size: 1.5em;
+    color: #000;
+    text-decoration: none;
+    font-weight: 100;
+    margin-left: 10vh; /* Adjusted margin for responsiveness */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Add margin between navigation links */
+.navigation a + a {
+    margin-left: 10px; /* Adjust the value as needed */
+}
+
+.navigation a::after {
+    content: '';
+    position: absolute;
+    left: -25px;
+    bottom: -6px;
+    width: 150px;
+    height: 3px;
+    background: black;
+    border-radius: 5px;
+    margin-right: 15px;
+    transform: scaleX(0);
+    transition: transform .5s;
+    transform-origin: right;
+}
+
+.navigation a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.navigation a:hover {
+    background: #506882;
+    color: #C5FFFA;
+}
+
+/* Login Button Styles */
+.navigation .btnLogin-popup {
+    width: 130px;
+    height: 50px;
+    background: transparent;
+    border: 2px solid #020101;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #000;
+    margin-left: 2rem;
+    transition: .5s;
+}
+
+.navigation .btnLogin-popup:hover {
+    background: #506882;
+    color: #C5FFFA;
+}
+
+/* ENROLLMENT Styles */
+.head {
+    position: relative;
+    bottom: -15rem;
+}
+
+.container,
+.container1 {
+    width: 1160px;
+    background-color: white;
+    text-align: left;
+    opacity: 10;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    color: black;
+    border-radius: 20px;
+    padding: 10px 20px;
+    position: relative;
+    bottom: -15rem;
+}
+
+.next {
+    text-align: right;
+}
+
+.date {
+    text-align: right;
+}
+
+/* Input Styles */
+input {
+    outline: 0;
+    border-width: 0 0 2px;
+    border-color: black;
+}
+
+input:focus {
+    border-color: black;
+}
+
+.add input,
+.pnr input,
+.fmn input,
+.name input,
+.ba input,
+.me input,
+.na input,
+.ca input {
+    width: auto;
+}
+
+/* Table Styles */
+table {
+    border-collapse: collapse;
+    width: 1200px;
+}
+
+td,
+th {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+/* Image Styles */
+img {
+    height: 75px;
+    width: 75px;
+    padding-left: 80px;
+    float: left;
+}
+
+/* Text Styles */
+.qwe {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: normal;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.zxc {
+    font-size: 20px;
+    font-style: bold;
+    font-weight: normal;
+}
+
+.fm {
+    font-size: 10px;
+    font-style: normal;
+    font-weight: normal;
+    text-align: center;
+}
+
+.ad {
+    text-align: center;
+    width: 200px;
+}
+
+.center {
+    margin: auto auto;
+    justify-content: center;
+    background-color: white;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+/* Button Styles */
+input[type=submit] {
+    background-color: black;
+    border: 1px solid black;
+    color: white;
+    font-size: 20px;
+    font-family: arial;
+    padding: 16px 32px;
+    text-decoration: none;
+    text-decoration-color: white;
+    margin: auto auto;
+    cursor: pointer;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+input[type=submit]:hover {
+    background-color: gray;
+    color: black;
+}
+
+/* Miscellaneous Styles */
+.regline {
+    text-align: left;
+    padding-left: 218px;
+}
+
+.regt {
+    text-align: left;
+    padding-left: 250px;
+}
+
+.container {
+    position: relative;
+    top: 15rem;
+}
+
+.container input {
+    width: 20em;
+}

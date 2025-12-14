@@ -1,0 +1,449 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styles */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-size: 100rem; /* Fallback background size */
+    background: linear-gradient(to right, black, white);
+  }
+
+.square {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: linear-gradient(to LEFT, rgb(175, 215, 211), rgb(123, 198, 167));
+}
+.container {
+  background: white;
+  border-radius: 10px;
+  margin-top: 13em;
+}
+.container h1{
+  text-align: center;
+  top: 15px;
+  position: relative;
+}
+.container p{
+  padding: 15px;
+  margin-left: 10px;
+}
+.container h2{
+  margin-left: 15px;
+}
+/* Header Styles */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+.logo {
+    background: url('logo.jpeg') no-repeat;
+    width: 100px;
+    height: 130px;
+    background-size: contain;
+    user-select: none;
+}
+
+/* Navigation Styles */
+.navigation {
+    display: flex;
+}
+
+.navigation a {
+    position: relative;
+    font-size: 1.5em;
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 1.9rem; /* Adjusted margin for responsiveness */
+}
+
+.navigation a::after {
+    content: '';
+    position: absolute;
+    left: -25px;
+    bottom: -6px;
+    width: 150px;
+    height: 3px;
+    background: black;
+    border-radius: 5px;
+    margin-right: 15px;
+    transform: scaleX(0);
+    transition: transform .5s;
+    transform-origin: right;
+}
+
+.navigation a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.navigation a:hover {
+    background: #506882;
+    color: #c5fffa;
+}
+
+/* Menu Toggle Styles */
+.menu-toggle {
+    display: none; /* Hide by default */
+    cursor: pointer;
+    padding: 10px;
+}
+
+.menu-toggle i {
+    font-size: 1.5em; /* Adjust icon size */
+}
+
+/* Menu List Styles */
+.menu-list {
+    display: none; /* Hide by default */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.menu-list.active {
+    display: flex; /* Show the menu list when active */
+    flex-direction: column;
+}
+
+
+.menu-list a {
+    padding: 15px 20px; /* Adjust padding as needed */
+    font-size: 1.2em;
+    text-decoration: none;
+    color: #000;
+    transition: background-color 0.3s;
+}
+
+.menu-list a:hover {
+    background-color: #f0f0f0; /* Hover background color */
+}
+
+/* Media Query for screen width 992px or less */
+@media screen and (max-width: 992px) {
+    .navigation a {
+        display: none; /* Hide navigation links */
+    }
+
+    .menu-toggle {
+        display: block; /* Display the menu toggle button */
+    }
+
+    /* Show the menu list by default */
+    .menu-list {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+/* Media Query for screen width 768px or less */
+@media screen and (max-width: 768px) {
+    .navigation {
+        justify-content: space-between; /* Adjust alignment */
+    }
+
+    .menu-toggle {
+        display: block; /* Display the menu toggle button */
+    }
+
+    .navigation a {
+        display: none; /* Hide navigation links */
+    }
+
+    /* Show the menu list when menu is active */
+    .menu-list.active {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+/* Media Query for screen width 480px or less */
+@media screen and (max-width: 480px) {
+    .navigation {
+        display: none; /* Hide the navigation */
+    }
+
+    .menu-toggle {
+        display: block; /* Display the menu toggle button */
+        cursor: pointer;
+    }
+
+    /* Hide the main header when menu is active */
+    header {
+        display: none;
+    }
+
+    /* Show the menu list when menu is active */
+    .menu-list.active {
+        display: flex;
+    }
+}
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+  }
+  
+  tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  
+  tr:hover {
+    background-color: #ddd;
+  }
+  
+  /* Main Section Styles */
+  main {
+    position: absolute;
+    margin-inline: auto;
+    top: 60rem;
+    background-color: #000000;
+    min-height: 10px;
+  }
+  
+  /* Values Section Styles */
+  .valuesr {
+    display: grid;
+    grid-template-columns: auto auto;
+    background-color: #ffffff;
+    padding: 10px;
+    grid-gap: 20px;
+    width: auto;
+    min-height: 10px;
+  }
+  
+  .about h1 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 3em;
+    color: rgb(255 255 255);
+    min-height: 10px;
+  }
+  
+  .about p {
+    text-align: center;
+    font-size: 1em;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: normal;
+    color: rgb(255 255 255);
+    min-height: 10px;
+  }
+  
+  .values {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.8);
+    padding: 10px; /* Adjust padding as needed */
+    font-size: 20px; /* Decrease the font size */
+    text-align: center;
+    min-height: 10px;
+  }
+  
+  /* Evalues Section Styles */
+  .evalues {
+    background-color: #f1f1f1;
+    padding: 10px;
+    gap: 20px;
+    min-height: 10px;
+  }
+  
+  /* Cvalues Section Styles */
+  .cvalues {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.8);
+    padding: 10px; /* Adjust padding as needed */
+    font-size: 20px; /* Decrease the font size */
+    text-align: center;
+    min-height: 10px;
+  }
+  
+  /* Eclass Section Styles */
+  .eclass {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: #ffffff;
+    padding: 10px;
+    grid-gap: 10px;
+    min-height: 10px;
+  }
+  
+  /* Main Heading Styles */
+  main h2 {
+    font-weight: bold;
+    font-size: 2em;
+    position: relative;
+    left: 40%;
+    margin-inline: auto;
+    min-height: 0px;
+  }
+  
+  /* Strands Section Styles */
+  .strands {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.8);
+    padding: 10px; /* Adjust padding as needed */
+    font-size: 20px; /* Decrease the font size */
+    text-align: center;
+  }
+  
+  /* Hymn Section Styles */
+  .hymn {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.8);
+    padding: 10px; /* Adjust padding as needed */
+    font-size: 20px; /* Decrease the font size */
+    text-align: center;
+  }
+  
+  /* Ehymn Section Styles */
+  .ehymn {
+    display: grid;
+    background-color: #e9e9e9;
+    padding: 10px;
+  }
+  
+  /* Personal Details Container Styles */
+  .personal-details-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  
+  /* Personal Details Styles */
+  .personal-details {
+    border: 5px solid #000000;
+    padding: 30px;
+    margin: 5px;
+    position: relative;
+    right: 30rem;
+    height: max-content;
+    top: 20rem;
+    width: 48%; /* Changed value to allow two columns to fit in the container */
+    min-height: 10px;
+  }
+  
+  /* Other Details Styles */
+  .other-details {
+    margin: 5px;
+    top: 20rem;
+    position: relative;
+    float: right;
+    height: max-content;
+    min-height: 10px;
+    right: 10em;
+  }
+  
+  /* Details Value Styles */
+  .other-details, .details-value {
+    border: 2px solid #000000;
+    padding: 15px;
+    font-size: 1em;
+    min-height: 10px;
+  }
+  
+  /* Details Label Styles */
+  .details-label {
+    font-weight: bold;
+    min-height: 10px;
+  }
+  
+  /* Personal and Other Details Styles */
+  .personal-details, .other-details {
+    width: 50%;
+    border: 5px solid #000000;
+    min-height: 10px;
+  }
+  
+  /* Details Table Styles */
+  .details-table {
+    display: table;
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr)); /* Two columns with flexible width */
+    gap: 20px; /* Add some gap between grid items */
+    min-height: 10px;
+  }
+  
+  /* Other Details Table Styles */
+  .other-details .details-table {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(150px, 1fr)); /* Adjusted to three columns with flexible width */
+    gap: 20px; /* Add some gap between grid items */
+    min-height: 10px;
+  }
+  
+  /* Other Details Value Styles */
+  .other-details .details-value {
+    padding: 15px;
+    font-size: 1em;
+    min-height: 10px;
+  }
+  
+  /* Image Styles */
+  .img img {
+    width: 150%;
+    height: 150%;
+    position: relative;
+    top: -40%;
+    left: 10rem;
+    min-height: 10px;
+  }
+  
+  .img {
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    min-height: 10px;
+  }
+  
+  /* Useri Styles */
+  .useri {
+    font-size: 1.5em;
+    position: relative;
+    top: -10em;
+    min-height: 10px;
+  }
+  
+  /* Footer Styles */
+  #footer {
+    background: black;
+    padding: 30px 0;
+    color: #ffffff;
+    font-size: 1.5em;
+    text-align: center;
+    position: relative;
+    overflow-y: auto;
+    min-height: 10px;
+  }
+  

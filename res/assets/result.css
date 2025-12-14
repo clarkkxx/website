@@ -1,0 +1,305 @@
+/* Global Styles */
+body {
+    background-image: linear-gradient(to LEFT, rgb(255, 255, 255), rgb(0, 0, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+* {
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+/* Form Styles */
+form {
+    width: 50em;
+    border: 2px solid #ccc;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    position: relative;
+    top: 68em;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+input {
+    display: block;
+    border: 2px solid #ccc;
+    width: 95%;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+label {
+    color: #888;
+    font-size: 18px;
+    padding: 10px;
+}
+
+button {
+    float: right;
+    background: #555;
+    padding: 10px 15px;
+    color: #fff;
+    border-radius: 5px;
+    margin-right: 10px;
+    border: none;
+}
+
+button:hover {
+    opacity: .7;
+}
+
+.error {
+    background: #F2DEDE;
+    color: #A94442;
+    padding: 10px;
+    width: 95%;
+    border-radius: 5px;
+    margin: 20px auto;
+}
+
+.success {
+    background: #D4EDDA;
+    color: #40754C;
+    padding: 10px;
+    width: 95%;
+    border-radius: 5px;
+    margin: 20px auto;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+}
+
+.ca {
+    font-size: 14px;
+    display: inline-block;
+    padding: 10px;
+    text-decoration: none;
+    color: #444;
+}
+
+.ca:hover {
+    text-decoration: underline;
+}
+
+/* Header Styles */
+#main-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+/* Logo Styles */
+.logo {
+    background: url('logo.jpeg') no-repeat;
+    width: 100px;
+    height: 130px;
+    background-size: contain;
+    user-select: none;
+}
+
+/* Navigation Styles */
+.navigation a {
+    position: relative;
+    font-size: 1.5em;
+    color: #000;
+    text-decoration: none;
+    font-weight: 100;
+    margin-left: 5vh; /* Adjusted margin for responsiveness */
+}
+
+.navigation a::after {
+    content: '';
+    position: absolute;
+    left: -25px;
+    bottom: -6px;
+    width: 150px;
+    height: 3px;
+    background: black;
+    border-radius: 5px;
+    margin-right: 15px;
+    transform: scaleX(0);
+    transition: transform .5s;
+    transform-origin: right;
+}
+
+.navigation a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.navigation a:hover {
+    background: #506882;
+    color: #C5FFFA;
+}
+
+/* Login Button Styles */
+.navigation .btnLogin-popup {
+    width: 130px;
+    height: 50px;
+    background: transparent;
+    border: 2px solid #020101;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #000;
+    margin-left: 2rem;
+    transition: .5s;
+}
+
+.navigation .btnLogin-popup:hover {
+    background: #506882;
+    color: #C5FFFA;
+}
+
+/* Enrollment Styles */
+.head {
+    position: relative;
+    top:  75rem;
+}
+
+.next {
+    text-align: right;
+}
+
+.date {
+    text-align: right;
+}
+
+/* Input Styles */
+input {
+    outline: 0;
+    border-width: 2px;
+    border-color: black;
+}
+
+input:focus {
+    border-color: black;
+}
+
+.add input,
+.pnr input,
+.fmn input,
+.name input,
+.ba input,
+.me input,
+.na input,
+.ca input {
+    width: auto;
+}
+
+/* Table Styles */
+table {
+    border-radius: 50px;
+    border-collapse: collapse;
+    width: 1200px;
+    background: white;
+}
+
+td,
+th {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+/* Image Styles */
+img {
+    position: relative;
+    height: 100px;
+    width: 100px;
+    left: 7px;
+    padding-left: 0px;
+    float: left;
+}
+
+/* Button Styles */
+input[type=submit] {
+    background-color: black;
+    border: 1px solid black;
+    color: white;
+    font-size: 20px;
+    font-family: arial;
+    padding: 16px 32px;
+    text-decoration: none;
+    text-decoration-color: white;
+    margin: auto auto;
+    cursor: pointer;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 20px;
+}
+
+/* Miscellaneous Styles */
+.regline {
+    text-align: left;
+    padding-left: 218px;
+}
+
+.regt {
+    text-align: left;
+    padding-left: 250px;
+}
+
+.container {
+    position: relative;
+}
+
+.container input {
+    width: 34em;
+    bottom: 30px;
+    position: relative;
+    left: 100px;
+}
+
+/* Add margin-bottom to create space between the two select elements */
+.container select[name="gen"] {
+    margin-left: 14.5em;
+    width: 20em;
+}
+
+/* Add margin-bottom to create space between the two select elements */
+.container select[name="cs"] {
+    margin-left: 10em;
+    width: 20em;
+}
+
+/* Add margin-bottom to create space between the two select elements */
+.container input[name="age"] {
+    margin-bottom: 3em;
+}
+
+.input-container {
+    margin-bottom: 15px;
+}
+
+.invalid-input {
+    border: 2px solid red;
+}
+.container h4 {
+    display: block;
+    margin-block-start: 1.33em;
+    margin-block-end: 1.33em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}   
